@@ -1,0 +1,14 @@
+<map id="ParabolicBoxDomainPdeModifier&lt; DIM &gt;" name="ParabolicBoxDomainPdeModifier&lt; DIM &gt;">
+<area shape="rect" id="Node000001" title=" " alt="" coords="10,1923,271,2267"/>
+<area shape="rect" id="Node000002" href="$classAbstractBoxDomainPdeModifier.html" title=" " alt="" coords="5,1453,276,1873"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="143,1887,143,1922,138,1922,138,1887"/>
+<area shape="rect" id="Node000003" href="$classAbstractPdeModifier.html" title=" " alt="" coords="21,869,261,1404"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="143,1418,143,1453,138,1453,138,1418"/>
+<area shape="rect" id="Node000004" href="$classAbstractCellBasedSimulationModifier.html" title=" " alt="" coords="18,521,263,820"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="143,834,143,869,138,869,138,834"/>
+<area shape="rect" id="Node000005" href="$classIdentifiable.html" title=" " alt="" coords="18,5,253,111"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="139,125,142,521,137,521,133,125"/>
+<area shape="rect" id="Node000006" href="$classAbstractCellBasedSimulationModifier.html" title=" " alt="" coords="157,160,431,459"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="178,121,202,158,197,161,173,124"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="228,473,207,522,202,520,223,471"/>
+</map>
